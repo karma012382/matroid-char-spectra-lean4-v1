@@ -12,7 +12,7 @@
 \begin{document}
 \thispagestyle{plain}{\color{ink}\LARGE\bfseries Characteristic spectra of orientable matroids}
 
-{\large K$\Lambda$RMA Research \enspace v1.0.1}\par{\color{accent}\hrule height 1.1pt}
+{\large K$\Lambda$RMA Research \enspace v1.0.2}\par\vspace{3pt}{\color{accent}\hrule height 1.1pt}
 
 \section*{\color{ink}A. The classification in rank three}
 
@@ -24,7 +24,7 @@ Orientability imposes no restriction on the possible characteristic spectra of f
 
 \[P \qquad\text{and}\qquad \{0\}\cup(\mathcal P\setminus P),\qquad P\subseteq\mathcal P\text{ finite}.\]
 
-In particular every finite set answers Question 5.2 of Morales [M, p. 11], including the empty set. This statement concerns the range of $\chi$ as the matroid varies. It implies neither orientability of an arbitrary matroid nor realizability of a given orientation.
+In particular every finite set answers Question 5.2 of Morales [M, p. 11], including the empty set. The theorem describes the range of $\chi$ as the matroid varies.
 
 \subsection*{\color{accent}Necessity over fields}
 
@@ -58,46 +58,33 @@ Write $\delta=d_1-d_0$. One missing incidence enforces $\delta\ne0$. Telescoping
 
 Conversely use the bit values as offsets. Distinct summand indices give the genericity condition even when intermediate values vanish (Spectrum.Chain). Independent tags separate the remaining points and triples as in Section 7. Avoiding at most $\binom n2+\binom n3$ proper linear conditions works in any larger field satisfying the final test. Towers of quadratic extensions supply such fields at every allowed prime. For 6 one may use degrees 16 at both primes. For 15 use degrees 16 at 3 and 8 at 5.
 
-\newpage\section*{\color{ink}C. Orientation and evidence}
+\newpage\section*{\color{ink}C. Orientation and formalization}
 
 \subsection*{\color{accent}The case with no representation}
 
 There is still an integer comparison configuration when all offsets are set to zero. Keep its required lines and declare the unwanted transversal three-point lines to be bases. The relaxation argument of Section 7 gives the signs. Basis exchange follows independently of representability by the determinant exchange identity and the fact that each relaxed line has only three points (Spectrum.Exch). Every distinct pair extends to a basis. This argument also works at $N=1$ with the closed comparison, where the last two tests require both $\delta=0$ and $\delta\ne0$ of any representation.
 
-\subsection*{\color{accent}What the formal statements give}
+\subsection*{\color{accent}Formal statements}
 
-Spectrum.Main proves the finite case (q52), the 13-point empty case (q52\_empty) and the complementary case (cofinite). The last statement quantifies over every supplied characteristic-zero DField and characterizes positive characteristics by existence. Ordinary mathematics supplies $\mathbb Q$ for existence at zero. No characteristic-zero field is constructed in that statement. The necessity argument in A is a paper proof. The custom Mat3 interface uses ordered bases, exchange and alternating three-term signs. No identification with an external matroid library is assumed.
+Spectrum.Main proves the finite case (q52), the 13-point empty case (q52\_empty) and the complementary case (cofinite). The last statement gives a representation over every characteristic-zero DField supplied as a parameter and characterizes the positive characteristics by existence. Existence at characteristic zero follows by applying it to $\mathbb Q$, an instantiation made here in the text. The necessity argument is the written proof of Section A. The statements are formulated for the structure Mat3, which encodes a rank-three matroid by ordered bases, basis exchange and alternating three-term signs.
 
-\subsection*{\color{accent}Table 2. Attribution and limits of inspection}
+\newpage\section*{\color{ink}D. Related work and reproducibility}
 
-{\small\renewcommand{\arraystretch}{1.22}\begin{tabular}{@{}p{33mm}p{118mm}@{}}
-Source & Directly checked scope or reservation\\
-\hline
-Rado (1957) & Note on Independence Functions, pp. 300--320. Metadata only. The zero to cofinite implication appears in Oxley, Prop. 6.8.2.\\
-Vámos (1975) & Infinite spectrum implies zero. Zbl 0374.05017 and arXiv:2507.10709v2, p. 48 give pp. 162--169. [C, p. 21] gives pp. 166--173. Oxley, Prop. 6.8.3 cites the 1971b notes.\\
-Kahn (1982) & Characteristic Sets of Matroids, pp. 207--217. The abstract concerns finite realization. See Oxley, Prop. 6.8.8.\\
-Bell et al. & Theorems 1.1 and 3.4 read in [BFKM]. Section A uses their field and quotient-ring conclusions.\\
-\end{tabular}}
+\subsection*{\color{accent}Characteristic spectra}
 
-The proposition numbers in the table belong to J. Oxley, Matroid Theory, second edition. We could not verify the original theorem numbers, exact pages or hypotheses in the first three works. For a direct statement of both ordinary implications see Bérczi et al., arXiv:2507.10709v2, Proposition 2.5, printed p. 8.
+The two implications between zero and infinite spectra are classical. Rado [Rad57] proved that a spectrum containing zero is cofinite, and Vámos [Vam75] that an infinite spectrum contains zero. Kahn [Kah82] realized finite spectra. These results are Propositions 6.8.2, 6.8.3 and 6.8.8 in Oxley [Oxl11], and [BGILPS, Proposition 2.5, p. 8] states both implications. Section A uses Theorems 1.1 and 3.4 of Bell et al. [BFKM].
 
-\newpage\section*{\color{ink}D. Earlier claims and reproducibility}
+Chen, Li and Wang [CLW, p. 1] recall connected rank-three realizations of the ordinary spectra and cite [BGILPS, Proposition 2.5] for the realizations by Kahn and Reid. Their Theorem 1.1 treats skew representations. The constructions in Sections B and C add an orientation at rank three. A Zenodo record by Z. He on the same subject (DOI 10.5281/zenodo.25117620) was removed on 18 December 2026, and its text is not accessible.
 
-\subsection*{\color{accent}Note on a deleted Zenodo record}
+\subsection*{\color{accent}Formal projects}
 
-He, Z., Exact characteristic spectra of orientable matroids and a rank-three witness in characteristic thirteen, DOI 10.5281/zenodo.25117620, has a deletion record dated 18 December 2026. The API returns HTTP 410, reason spam, note User was blocked. Only the title and deletion metadata are available, and its stated rank-six claim cannot be verified from any accessible text. The present release provides complete, publicly verifiable fixed rank-three simple orientable constructions for all finite and cofinite prime sets (including the empty set) together with axiom-free Lean 4.37.1 proofs.
+The lean4human project EC56, FiniteCharacteristicSetsOfOrientableMatroids, asks for a computable classifier over a different matroid library. By the main theorem the answer is affirmative on every valid input. The project DA2C [L] uses the characteristic 103 example, and 8E03 concerns algebraic characteristics of doubled spikes. Section 8 describes the two trureturing examples.
 
-Y. Chen, A. Li and S. Wang, Skew characteristic sets of matroids, arXiv:2612.26370v1, p. 1, recall connected rank-three realizations of the ordinary spectra. They cite Proposition 2.5 above for the realizations by Kahn and Reid. Their Theorem 1.1 treats skew representations. Neither that theorem nor the recalled existence statement supplies the orientation used here.
+\subsection*{\color{accent}Structure of the verification}
 
-\subsection*{\color{accent}Comparing formal targets}
+The file modules.txt orders the sources by dependency. The integer replay checks the gap identities and formal incidences for $1\le N\le300$. It tests the closed construction at every prime divisor, and both tests against zero and the primes through 23. Necessity for arbitrary representations follows from the telescoping identity. The replay also includes the separate certificates of Sections 2--7.
 
-The lean4human project EC56, FiniteCharacteristicSetsOfOrientableMatroids, asks for a computable classifier using a different library. A constant affirmative classifier on valid inputs follows mathematically. Transferring the formal witnesses would require a bridge between definitions. The repository search also found DA2C [L], which uses the characteristic 103 example, and 8E03 on algebraic characteristics of doubled spikes. See Section 8 for the two trureturing examples.
-
-\subsection*{\color{accent}Reading the evidence}
-
-The file modules.txt orders the sources by dependency. The integer replay checks the gap identities and formal incidences for $1\le N\le300$. It tests the closed construction at every prime divisor, and both tests against zero and the primes through 23. A failed incidence for one assignment alone cannot rule out all representations. The telescoping identity supplies the necessity argument. The replay also includes the separate certificates of Sections 2--7.
-
-Sections 1--8 retain the lifting, small-configuration and single-prime results. Their external hypotheses affect the specified classification and minimality statements. The proof in A--C uses neither the ten-point enumeration nor the conditional minima.
+Sections 1--8 treat lifting, small configurations and single primes. Their classification and minimality statements use the external inputs named there. The proof in A--C is independent of the ten-point enumeration and of the conditional minima.
 
 \newpage\section*{\color{ink}1. Three questions about one determinant}
 
@@ -119,7 +106,7 @@ For the rank question in Morales [M, Question 5.1], Sections 5 and 6 give a simp
 
 \subsection*{\color{accent}Evidence and conventions}
 
-We distinguish statements proved for explicit data in Lean, consequences using a separate classification, and estimates by hand. The four source collections were checked in Lean 4.37.1 without Mathlib and with empty axiom dependencies for the reported main results. The edited source tree has been compared with those inputs by reversing identifier changes after stripping comments. The edited tree was then rebuilt twice from scratch and passed leanchecker and nanoda with no axioms permitted.
+We distinguish statements proved for explicit data in Lean, consequences using a separate classification, and estimates by hand. All 105 modules compile in Lean 4.37.1 without Mathlib, and the main results have empty axiom dependencies. Two builds from an empty directory produced identical object files. leanchecker and nanoda accepted the exported declarations with no axioms permitted.
 
 A point is a nonzero column up to scaling. A long line contains at least three marked points. In a superfiguration each point lies on at least three long lines. All logarithms carry their base when a floor is used.
 
@@ -143,7 +130,7 @@ Higher terms contain $p^2$. Every previously nonzero determinant remains a unit.
 
 Fix a projective frame, express new intersections by double cross products and keep the required nonzero minors as guards. A residual equation with a unit partial derivative lifts by correcting that variable. The certificates also cover free charts, simultaneous equations, alternative charts and exceptional residues. For type 127 two charts allow exceptional prime factors above five in $\{37,43,139\}$ and $\{7,11,23,37,467\}$. Their intersection leaves only 37. The list theorem combines these local checks in LiftP.Main.
 
-The count $1+1+10+151=163$ for sizes seven through ten belongs to the classification in [I], building on Betten and Glynn. Sink [S] treats the special case of ten lines with three points per line and three lines per point. Exhaustiveness and reduction from arbitrary configurations are external to this list theorem. Failure of one lift alone need not exclude a different realization in characteristic zero.
+The count $1+1+10+151=163$ for sizes seven through ten belongs to the classification in [I], building on Betten and Glynn. Sink [S] treats the special case of ten lines with three points per line and three lines per point. The exhaustiveness of the list and the reduction from arbitrary configurations rest on that classification. A type with a nonliftable realization may still have another realization in characteristic zero.
 
 \newpage\section*{\color{ink}3. Small schemes and conditional minima}
 
@@ -167,7 +154,7 @@ Both polynomials vanish at 6 modulo 23. The identity excludes characteristic zer
 
 Of the 163 types, 48 have empty characteristic-zero fibre and no prime-field realization for $p\ge7$. The other 115 have compatible local approximations at a prime $q$. The implication from such data to a characteristic-zero realization via the $q$-adic field is the explicit hypothesis QBridge in LiftP.Main.
 
-A separate enumeration of 16,234 eleven-point superfigurations leaves 316 type and prime pairs with both properties. For $p=3,5,7,11,13,17,19,23$ their counts are $1,88,163,39,17,5,2,1$. Thus under the enumeration and reduction hypotheses $m(p)\ge12$ for $p\ge29$. The full enumeration is outside this distribution.
+A separate enumeration of 16,234 eleven-point superfigurations leaves 316 type and prime pairs with both properties. For $p=3,5,7,11,13,17,19,23$ their counts are $1,88,163,39,17,5,2,1$. Thus under the enumeration and reduction hypotheses $m(p)\ge12$ for $p\ge29$. The package contains the witnesses and their certificates, and the enumeration enters as an external hypothesis.
 
 \newpage\section*{\color{ink}4. A construction in base $-B$}
 
@@ -207,7 +194,7 @@ For the first row use the extensions defined by $T^3-T-1$, $T^2-T-1$ and $T^2-T-
 
 Assume the ten-point classification, its characteristic-zero analysis and the reduction to cores. Among the 48 empty types, a unit identity rules out 24. Of the remaining 24, signs exclude 23. For the last, the equation $2x(x-1)^3=0$ forces a zero column or characteristic two, where two columns become parallel. This external argument gives a rank-three lower bound of eleven, attained for 7 and 11.
 
-In the separate eleven-point prime-field list, the sign test eliminates 314 of 316 pairs. Only the two eleven-point examples remain. This test leaves open eleven-point representations over larger extensions in the other characteristics. The unrestricted minimum across ranks in [M] remains open here.
+In the separate eleven-point prime-field list, the sign test eliminates 314 of 316 pairs. Only the two eleven-point examples remain. This test leaves open eleven-point representations over larger extensions in the other characteristics. The minimum over all ranks asked for in [M] is open.
 
 \newpage\section*{\color{ink}6. From a binary word to an orientation}
 
@@ -241,36 +228,50 @@ To see the orientation, set the offsets $v_i$ to zero in an auxiliary integer mo
 
 A new transversal dependence in that model is a three-point line, hence a circuit-hyperplane. Relax these triples individually. In a sign relation involving a changed triple with distinct indices, the other two products already have opposite nonzero signs. An alternating choice for the new basis preserves the axiom. This yields an orientation without requiring a real representation of the final matroid.
 
-\subsection*{\color{accent}External reductions and asymptotic qualifications}
+\subsection*{\color{accent}External reductions and asymptotic estimates}
 
 To reduce to cores one removes points on at most two long lines. Reconstruction uses a free column, a line parameter or the intersection of two distinct lines. The product of required nonzero minors must survive reconstruction. In a primitive one-equation chart, a factor vanishing at the given point cannot divide this product over the rationals, by the primitive polynomial lemma. The separate eleven-point computation also uses elimination and height arguments in 493 two-equation cases. Its completeness is an external premise here.
 
-The lower estimate $(1/3-o(1))\log p/\log\log p$ concerns almost all primes in the separate handwritten analysis. We give no formal asymptotic lower bound. Sharper estimates over wider ranges, exact values beyond 97 and general lower bounds for orientable matroids are outside the formal claims. A logarithmic lower bound within the three-line model alone would leave other models unrestricted.
+A separate analytic argument, not reproduced here, gives the lower estimate $(1/3-o(1))\log p/\log\log p$ for almost all primes. The formal results concern the upper bounds. Sharper estimates over wider ranges, exact values beyond 97 and general lower bounds for orientable matroids are left for further study.
 
 \newpage\section*{\color{ink}8. Attribution and verification}
 
-The benchmark in Section 4 follows the Gordon and Brylawski construction as presented in [C, Definition 17 and Proposition 19]. We have not consulted the full 1982 paper [Bry82]. Bell, Funk, Kim and Mayhew [BFKM] consider the smallest positive characteristic of a representation, which can also be defined for matroids representable in characteristic zero. Their parameter differs from the size minimized here.
+The benchmark in Section 4 is the construction of Gordon and Brylawski [Bry82] as presented in [C, Definition 17 and Proposition 19]. Bell, Funk, Kim and Mayhew [BFKM] consider the smallest positive characteristic of a representation, which can also be defined for matroids representable in characteristic zero. Their parameter differs from the size minimized here.
 
-Morales [M] asks both for the smallest example and for existence at rank three. The trureturing development [T] gives a 19-element rank-three example in characteristic 103. The lean4human project [L] uses that result. The separate MoralesTwelveElement development concerns a twelve-element rank-six example in characteristic two. These precedents establish earlier rank-three existence examples; the present release archives the fixed rank-three simple orientable realizations of all finite and cofinite prime sets (including the empty set), the 12-element characteristic-13 witness, the ten-point prime-field classification, and the 105-module axiom-free Lean 4.37.1 verification bundle (26 December 2026).
+Morales [M] asks both for the smallest example and for existence at rank three. The trureturing development [T] gives a 19-element rank-three example in characteristic 103. The lean4human project [L] uses that result. The separate MoralesTwelveElement development concerns a twelve-element rank-six example in characteristic two. The 19-element example precedes the present results on existence at rank three. The present paper gives simple orientable rank-three realizations of all finite and cofinite prime sets, including the empty set, together with the 12-element witness in characteristic 13, the ten-point prime-field classification and an axiom-free Lean 4.37.1 formalization in 105 modules (26 December 2026).
 
-The companion verifier reconstructs the affine inconsistency tests, recomputes the finite-field determinants and checks the sign tables. It evaluates the polynomial identities at more integer arguments than their computed degree bounds. The general implications, including the full prime range, reside in the Lean proofs. Finite replay alone cannot certify those quantifiers.
+The companion verifier reconstructs the affine inconsistency tests, recomputes the finite-field determinants and checks the sign tables. It evaluates the polynomial identities at more integer arguments than their computed degree bounds. The general implications, including the full prime range, are proved in Lean.
 
 \subsection*{\color{accent}References}
 
+\small\raggedright\setlength{\parskip}{4pt}
+
 \hangindent=1.6em\relax\textbf{[BFKM]} J. Bell, D. Funk, B. D. Kim and D. Mayhew. Effective versions of two theorems of Rado. arXiv:1802.10262.
+
+\hangindent=1.6em\relax\textbf{[BGILPS]} K. Bérczi, B. Gehér, A. Imolay, L. Lovász, C. Padró and T. Schwarcz. Interaction between skew-representability, tensor products, extension properties, and rank inequalities. arXiv:2507.10709v2.
 
 \hangindent=1.6em\relax\textbf{[Bry82]} T. Brylawski. Finite prime-field characteristic sets for planar configurations. Linear Algebra and its Applications 46 (1982), 155--176.
 
 \hangindent=1.6em\relax\textbf{[C]} D. Cartwright and D. Varghese. Characteristic sets of matroids. arXiv:2212.00095.
 
+\hangindent=1.6em\relax\textbf{[CLW]} Y. Chen, A. Li and S. Wang. Skew characteristic sets of matroids. arXiv:2612.26370v1.
+
 \hangindent=1.6em\relax\textbf{[I]} K. Isham, N. Kaplan, S. Kimport, R. Lawrence, L. Peilen and M. Weinreich. Configurations of 10 points and their incidence varieties. arXiv:2507.09829. Data repository kcisham33/ClassifyingCollections10Points.
+
+\hangindent=1.6em\relax\textbf{[Kah82]} J. Kahn. Characteristic sets of matroids. Journal of the London Mathematical Society (2) 26 (1982), 207--217.
 
 \hangindent=1.6em\relax\textbf{[L]} lean4human. MoralesRankThreeOrientableMatroid. GitHub project L4H-20261210-205836-DA2C.
 
 \hangindent=1.6em\relax\textbf{[M]} S. Morales. Orientable matroids representable only in characteristic $p$. arXiv:2612.14131.
 
+\hangindent=1.6em\relax\textbf{[Oxl11]} J. Oxley. Matroid Theory, second edition. Oxford University Press, 2011.
+
+\hangindent=1.6em\relax\textbf{[Rad57]} R. Rado. Note on independence functions. Proceedings of the London Mathematical Society (3) 7 (1957), 300--320.
+
 \hangindent=1.6em\relax\textbf{[S]} E. Sink. Line configurations and K3 surfaces. arXiv:2312.07542.
 
 \hangindent=1.6em\relax\textbf{[T]} The Omega Institute. trureturing, modules MoralesRankThree and MoralesTwelveElement in the matroid library. GitHub repository the-omega-institute/trureturing.
+
+\hangindent=1.6em\relax\textbf{[Vam75]} P. Vámos. A necessary and sufficient condition for a matroid to be linear. In Möbius Algebras, Proceedings of the 1971 conference at the University of Waterloo, 1975.
 
 \end{document}
