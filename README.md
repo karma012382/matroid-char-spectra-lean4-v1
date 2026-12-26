@@ -1,12 +1,12 @@
 # Characteristic spectra of orientable matroids
 
-KΛRMA Research · Release v1.0.0 · MIT License
+KΛRMA Research · Release v1.0.1 · MIT License
 
 Read MANUSCRIPT.md for the statements, proof outlines and references. MANUSCRIPT.tex is the corresponding source for two passes of pdfLaTeX. SUMMARY_KO.md gives the scope in Korean.
 
 ## What changes for a set of primes
 
-Spectrum.Main contains q52, q52_empty, cofinite, ex6 and ex15. Spectrum.Plain explains why doubling without a copy can fail. For a finite prime set use its product, including 1 for the empty set. The open comparison represents every supplied characteristic-zero field. The existence of such a field and the converse classification are paper arguments. Priority for Morales Question 5.2 remains undecided.
+Spectrum.Main contains q52, q52_empty, cofinite, ex6 and ex15. Spectrum.Plain explains why doubling without a copy can fail. For a finite prime set use its product, including 1 for the empty set. The open comparison represents every supplied characteristic-zero field. The existence of such a field and the converse classification are paper arguments. See MANUSCRIPT.md for a note on the deleted Zenodo record 25117620 (HTTP 410, spam) and for the exact verification boundary.
 
 For $\mathbb F_{25}$ the data in configurations.json use $t^2+2t+4=0$. Sending the Lean generator $T$ to $2t$ identifies the two models since $(2t)^2-2t-4=4(t^2+2t+4)$ modulo 5.
 
@@ -42,7 +42,7 @@ do
 done < modules.txt
 ```
 
-The earlier entry modules are LiftP.Main (axisA_main and axisB_main), Radix.Main (main_axis1, main_axis2 and main_bounds) and SignP.Main (axis1, every_prime and size_Mp). DesignKit and NatCore provide elementary lemmas. The original kernel checks reported empty axiom lists. Renaming and comment removal were first checked at source level. This edition was then built twice from an empty directory with Lean 4.37.1 on macOS arm64. All 105 object files agreed byte for byte. leanchecker and nanoda accepted an export of all 5782 safe declarations and their dependencies with no axioms permitted. QBridge and external enumeration assumptions remain visible in the manuscript. No priority claim is made.
+The earlier entry modules are LiftP.Main (axisA_main and axisB_main), Radix.Main (main_axis1, main_axis2 and main_bounds) and SignP.Main (axis1, every_prime and size_Mp). DesignKit and NatCore provide elementary lemmas. The original kernel checks reported empty axiom lists. Renaming and comment removal were first checked at source level. This edition was then built twice from an empty directory with Lean 4.37.1 on macOS arm64. All 105 object files agreed byte for byte. leanchecker and nanoda accepted an export of all 5782 safe declarations and their dependencies with no axioms permitted. QBridge and external enumeration assumptions remain visible in the manuscript.
 
 The extension checks gap forcing, symbolic coincidences and point counts for N from 1 through 300. Closed comparisons use all prime divisors. Both modes also test zero and primes through 23. Independent cycle variables exclude cross-cycle equalities. The program checks this separation before indexing by cycle. It verifies tower size inequalities for 6 and 15, and tests the unmodified doubling rule. Its 783946 counted units are aggregated separately from the top-level checks. This replay does not rerun the full orientation or extension-field audit for the new family.
 

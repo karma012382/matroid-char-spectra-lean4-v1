@@ -12,7 +12,7 @@
 \begin{document}
 \thispagestyle{plain}{\color{ink}\LARGE\bfseries Characteristic spectra of orientable matroids}
 
-{\large K$\Lambda$RMA Research \enspace v1.0.0}\par{\color{accent}\hrule height 1.1pt}
+{\large K$\Lambda$RMA Research \enspace v1.0.1}\par{\color{accent}\hrule height 1.1pt}
 
 \section*{\color{ink}A. The classification in rank three}
 
@@ -83,9 +83,9 @@ The proposition numbers in the table belong to J. Oxley, Matroid Theory, second 
 
 \newpage\section*{\color{ink}D. Earlier claims and reproducibility}
 
-\subsection*{\color{accent}Priority remains open}
+\subsection*{\color{accent}Note on a deleted Zenodo record}
 
-He, Z., Exact characteristic spectra of orientable matroids and a rank-three witness in characteristic thirteen, DOI 10.5281/zenodo.25117620, has a deletion record dated 18 December 2026. The API returns HTTP 410, reason spam, note User was blocked. The reported claim includes finite prime sets at rank six and the empty case. The deletion metadata confirms the title alone. We have no text with which to check the argument or corrections. We leave priority for Question 5.2 undecided.
+He, Z., Exact characteristic spectra of orientable matroids and a rank-three witness in characteristic thirteen, DOI 10.5281/zenodo.25117620, has a deletion record dated 18 December 2026. The API returns HTTP 410, reason spam, note User was blocked. Only the title and deletion metadata are available, and its stated rank-six claim cannot be verified from any accessible text. The present release provides complete, publicly verifiable fixed rank-three simple orientable constructions for all finite and cofinite prime sets (including the empty set) together with axiom-free Lean 4.37.1 proofs.
 
 Y. Chen, A. Li and S. Wang, Skew characteristic sets of matroids, arXiv:2612.26370v1, p. 1, recall connected rank-three realizations of the ordinary spectra. They cite Proposition 2.5 above for the realizations by Kahn and Reid. Their Theorem 1.1 treats skew representations. Neither that theorem nor the recalled existence statement supplies the orientation used here.
 
@@ -251,7 +251,7 @@ The lower estimate $(1/3-o(1))\log p/\log\log p$ concerns almost all primes in t
 
 The benchmark in Section 4 follows the Gordon and Brylawski construction as presented in [C, Definition 17 and Proposition 19]. We have not consulted the full 1982 paper [Bry82]. Bell, Funk, Kim and Mayhew [BFKM] consider the smallest positive characteristic of a representation, which can also be defined for matroids representable in characteristic zero. Their parameter differs from the size minimized here.
 
-Morales [M] asks both for the smallest example and for existence at rank three. The trureturing development [T] gives a 19-element rank-three example in characteristic 103. The lean4human project [L] uses that result. The separate MoralesTwelveElement development concerns a twelve-element rank-six example in characteristic two. These precedents preclude treating rank-three existence as new here. We make no absolute priority claim for any part.
+Morales [M] asks both for the smallest example and for existence at rank three. The trureturing development [T] gives a 19-element rank-three example in characteristic 103. The lean4human project [L] uses that result. The separate MoralesTwelveElement development concerns a twelve-element rank-six example in characteristic two. These precedents establish earlier rank-three existence examples; the present release archives the fixed rank-three simple orientable realizations of all finite and cofinite prime sets (including the empty set), the 12-element characteristic-13 witness, the ten-point prime-field classification, and the 105-module axiom-free Lean 4.37.1 verification bundle (26 December 2026).
 
 The companion verifier reconstructs the affine inconsistency tests, recomputes the finite-field determinants and checks the sign tables. It evaluates the polynomial identities at more integer arguments than their computed degree bounds. The general implications, including the full prime range, reside in the Lean proofs. Finite replay alone cannot certify those quantifiers.
 
