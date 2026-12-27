@@ -1,8 +1,8 @@
 # Characteristic spectra of orientable matroids
 
-KΛRMA Research · Release v1.0.2 · MIT License
+KΛRMA Research · Release v1.0.3 · MIT License
 
-For every finite set $P$ of primes there is a simple orientable matroid of rank three representable in exactly the characteristics in $P$, and another representable in exactly the characteristics outside $P$, zero included. Let $N$ be the product of the primes in $P$, with $N=1$ for the empty set, and let $s_2$ be the binary digit sum. Both matroids have $16\lfloor\log_2 N\rfloor+10s_2(N)+3$ points. This answers Question 5.2 of Morales (arXiv:2612.14131) for every finite set of primes, including the empty set.
+For every finite set $P$ of primes there is a simple orientable matroid of rank three representable in exactly the characteristics in $P$, and another representable in exactly the characteristics outside $P$, zero included. Let $N$ be the product of the primes in $P$, with $N=1$ for the empty set, and let $s_2$ be the binary digit sum. Both matroids have $16\lfloor\log_2 N\rfloor+10s_2(N)+3$ points. Kahn (1982) realized every finite set, and Reid every cofinite set containing zero, by matroids of rank three with no orientation required. The matroids here are orientable, so every finite set of primes asked about in Question 5.2 of Morales (arXiv:2612.14131), including the empty set, is realized by an orientable matroid of rank three. The DataCite abstract of a Zenodo record by Z. He (DOI 10.5281/zenodo.25117620, concept DOI 10.5281/zenodo.25117619), registered on 12 December 2026 and removed on 18 December, claims an answer to that question using matroids of rank six.
 
 The manuscript also treats the lifting of ten-point configurations modulo $p^2$, small schemes that force a prime characteristic, and orientable rank-three matroids whose spectrum is a single prime.
 
@@ -40,7 +40,7 @@ Each obstruction contains the prime, ten columns and a left-null vector indexed 
 
 For $\mathbb F_{25}$ the data in configurations.json use $t^2+2t+4=0$. Sending the Lean generator $T$ to $2t$ identifies the two models since $(2t)^2-2t-4=4(t^2+2t+4)$ modulo 5.
 
-The replay covers 21 obstructions, 22 prime-plane charts, twelve orientations with their fields, prefix tests below 100 and selected size formulas. The general quantifiers are proved in Lean. Sections 2, 3 and 5 of the manuscript treat the classification of small types and the exclusion of characteristic two at eleven.
+The replay covers 21 obstructions, 22 prime-plane charts, twelve orientations with their fields, prefix tests below 100 and selected size formulas. The general quantifiers are proved in Lean. Sections 2 and 3 of the manuscript treat the classification of small types. SignP.Main (axis1) proves that every field representing the eleven-point example for 11 has characteristic 11, which excludes characteristic two.
 
 For the constructions of Sections B and C the replay checks gap forcing, symbolic coincidences and point counts for N from 1 through 300. Closed comparisons use all prime divisors, and both modes are tested against zero and the primes through 23. Each cycle has its own variable, which excludes cross-cycle equalities, and the program checks this separation before indexing by cycle. It also verifies the tower size inequalities for 6 and 15 and tests doubling without a copy. These 783946 units are counted separately from the top-level checks. Spectrum.Main proves orientability and the existence of the representing fields for this family.
 
