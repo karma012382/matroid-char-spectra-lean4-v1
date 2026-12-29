@@ -1,15 +1,14 @@
 cff-version: 1.2.0
-message: "If you use this software or proofs, please cite it as below."
+message: Please cite this version when using the formalization or the paper.
 type: software
-title: "Characteristic spectra of orientable matroids (Axiom-Free Lean 4 Proofs, 105 Modules)"
-version: "1.0.3"
-date-released: "2026-12-26"
-doi: "10.5281/zenodo.25658273"
-url: "https://github.com/karma012382/matroid-char-spectra-lean4-v1"
+title: Characteristic spectra of orientable matroids
+version: 1.1.0
 license: MIT
 authors:
-  - family-names: Kim
-    given-names: Kangsu
-    affiliation: "KΛRMA Research"
-    email: "KARMA082@proton.me"
-    orcid: "https://orcid.org/0009-0003-3133-8151"
+- name: KΛRMA Research
+repository-code: https://github.com/karma012382/matroid-char-spectra-lean4-v1
+abstract: For each finite set of primes, two simple orientable rank-three matroids on the same ground set differ in a single basis. One realizes precisely the prescribed characteristics. The other realizes their complement, including zero. Kahn and Reid realized the two forms in rank three without prescribing an orientation. The abstract of Z. He (DataCite, 10.5281/zenodo.25117619) claims that orientable matroids of rank six realize every finite set of primes, including the empty set. It also describes a thirteen-point rank-three example with spectrum {13}. Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, Lean 4 formalization, and drafting. KΛRMA Research directed the research, set the verification standards, reviewed all results, and takes full responsibility for the content.
+identifiers:
+- type: doi
+  value: 10.5281/zenodo.25658273
+  description: Concept DOI for all versions

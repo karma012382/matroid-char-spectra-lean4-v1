@@ -1,0 +1,73 @@
+{
+  "title": "Characteristic spectra of orientable matroids",
+  "version": "1.1.0",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "KΛRMA Research"
+    }
+  ],
+  "description": "For each finite set of primes, two simple orientable rank-three matroids on the same ground set differ in a single basis. One realizes precisely the prescribed characteristics. The other realizes their complement, including zero. Kahn and Reid realized the two forms in rank three without prescribing an orientation. The abstract of Z. He (DataCite, 10.5281/zenodo.25117619) claims that orientable matroids of rank six realize every finite set of primes, including the empty set. It also describes a thirteen-point rank-three example with spectrum {13}. Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, Lean 4 formalization, and drafting. KΛRMA Research directed the research, set the verification standards, reviewed all results, and takes full responsibility for the content.",
+  "keywords": [
+    "matroids",
+    "orientability",
+    "characteristic sets",
+    "Lean 4"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/karma012382/matroid-char-spectra-lean4-v1/releases/tag/v1.1.0",
+      "relation": "isIdenticalTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.25658273",
+      "relation": "isVersionOf"
+    },
+    {
+      "identifier": "10.5281/zenodo.25673106",
+      "relation": "isNewVersionOf"
+    },
+    {
+      "identifier": "arXiv:2612.14131",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:2507.10709",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:2212.00095",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:2507.09829",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:2612.26370",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1093/acprof:oso/9780198566946.001.0001",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.5281/zenodo.25117619",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1112/jlms/s2-26.2.207",
+      "relation": "cites"
+    },
+    {
+      "identifier": "https://github.com/skyho0526/doubled-spike-representability-disproof/tree/6c352580d13062b205ccc6b607da91517b338e9a",
+      "relation": "cites"
+    },
+    {
+      "identifier": "https://www.trureturing.org/research/morales-2026-rank-three-orientable-matroid/",
+      "relation": "cites"
+    }
+  ]
+}
