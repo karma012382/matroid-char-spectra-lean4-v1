@@ -2,7 +2,7 @@
 
 KΛRMA Research · [Concept DOI 10.5281/zenodo.25658273](https://doi.org/10.5281/zenodo.25658273)
 
-v1.1.0 · [PDF](MANUSCRIPT.pdf) · [LaTeX source](MANUSCRIPT.tex)
+v1.1.1 · [PDF](MANUSCRIPT.pdf) · [LaTeX source](MANUSCRIPT.tex)
 
 ## Abstract
 
@@ -30,7 +30,7 @@ elements, differing in just one basis, with
 
 Each allowed prime admits a finite representing field. The second matroid is representable over every field of characteristic zero. These two forms of spectrum exhaust the possibilities for all finite matroids.
 
-Morales [7, Theorem 1.4] realizes $\lbrace p\rbrace$ by an orientable doubled spike of rank $2p+2$. Question 5.2 of that paper asks which finite sets occur for orientable matroids. Theorem 1 gives every set, including the empty one. The nine-point non-Pappus matroid already gives an orientable example with empty spectrum by relaxing a line of the real Pappus configuration. Taking $P=\lbrace p\rbrace$ also answers the rank-three existence part of Question 5.1. The minimum size across ranks is a separate problem.
+Morales [7, Theorem 1.4] realizes $\lbrace p\rbrace$ by an orientable doubled spike of rank $2p+2$. Question 5.2 of that paper asks which finite sets occur for orientable matroids. Theorem 1 gives every set, including the empty one. The nine-point non-Pappus matroid already gives an orientable example with empty spectrum by relaxing a line of the real Pappus configuration. Taking $P=\lbrace p\rbrace$ also answers the rank-three existence part of Question 5.1.
 
 Kahn and Reid already realized the two forms in rank three without prescribing an orientation [1, Proposition 2.5]. Reid's examples admit real representations. The challenge for nonempty finite spectra is to produce signs when characteristic zero is forbidden.
 
@@ -60,7 +60,7 @@ The two copies cost six points each and the three additions cost ten each. With 
 
 The abstract of He [4] claims every finite set of primes, including the empty set, using orientable matroids of rank six. It also describes a thirteen-point rank-three example for $\lbrace 13\rbrace$. The nineteen-point example for $\lbrace 103\rbrace$ in [9] predates this paper. The cycles below share the idea of independent parameters with the triangular construction of Chen, Li and Wang [3, Section 3]. Concurrency makes the arithmetic additive here.
 
-Morales's Question 5.3 concerns *algebraic* representations of the doubled spike constructed there. On 21 December 2026, skyho0526 [8] posted an AI-generated Lean proof excluding positive characteristics other than $p$ for that question. Our theorem concerns linear representations of a different family.
+Morales's Question 5.3 concerns *algebraic* representations of the doubled spike constructed there. The Lean proof by skyho0526 [8] excludes positive characteristics other than $p$ for that question.
 
 ## 3. Arithmetic on three lines
 
@@ -388,7 +388,7 @@ The integer replay tests the two patterns for $1\le N\le300$, the 21 obstruction
 
 The classical restrictions on spectra are due to Rado and Vámos. See Oxley [10, Propositions 6.8.2 and 6.8.3]. For the rank-three constructions of Kahn [6] and Reid see [1, Proposition 2.5 and its proof]. The Gordon and Brylawski benchmark $2\lfloor\log_2(p+1)\rfloor+6$ is described in [2, Definition 17 and Proposition 19]. The explicit bounds in the Lean development (`Radix.main_bounds`) improve it for every prime except $5$, where the displayed witness ties it.
 
-The literature check on 29 December 2026 covered arXiv, GitHub and Zenodo metadata through DataCite. The record for [4] was registered on 12 December and removed on 18 December 2026. Our description refers to its surviving abstract. In [8] the formal statement concerns algebraic independence over a base field. This differs from the determinant test in (1).
+In [8] the formal statement concerns algebraic independence over a base field. This differs from the determinant test in (1).
 
 ### Use of AI
 

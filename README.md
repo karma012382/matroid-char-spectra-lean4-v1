@@ -2,7 +2,7 @@
 
 KΛRMA Research · [Concept DOI 10.5281/zenodo.25658273](https://doi.org/10.5281/zenodo.25658273)
 
-v1.1.0 · MIT · Lean 4.37.1
+v1.1.1 · MIT · Lean 4.37.1
 
 For each finite set of primes, two simple orientable rank-three matroids on the same ground set differ in a single basis. One realizes precisely the prescribed characteristics. The other realizes their complement, including zero.
 
@@ -18,11 +18,11 @@ Read the [full Markdown paper](MANUSCRIPT.md) alongside the PDF. Both use the sa
 
 [He’s abstract](https://commons.datacite.org/doi.org/10.5281/zenodo.25117619) claims all finite sets of primes, including the empty set, in rank six with orientable matroids. Theorem 1 gives a rank-three construction. Under the external checks and reduction in Section 8.2, an orientable rank-three matroid representable in positive characteristic but not in characteristic zero needs at least eleven points. Proposition 13 attains eleven at 7 and 11.
 
-Spectrum.Main contains q52, q52_empty and cofinite. Spectrum.WordN gives the common size. Spectrum.Plain shows what goes wrong without copies. The general restriction on spectra is proved in the paper. The conditional minimum sizes additionally use QBridge, reduction to cores and an external eleven-point enumeration.
+Spectrum.Main contains q52, q52_empty and cofinite. Spectrum.WordN gives the common size. Spectrum.Plain shows what goes wrong without copies. The general restriction on spectra is proved in the paper. Section 8 identifies the inputs to the minimum-size results, including `QBridge`, reduction to cores and the eleven-point enumeration.
 
 ## Verification
 
-The 105 source files in lean/ use the order in lean/modules.txt. The replay reads configurations.json and obstructions.json. SHA256SUMS.txt covers every other package file.
+The 105 source files in lean/ use the order in lean/modules.txt. The replay reads configurations.json and obstructions.json. SHA256SUMS.txt lists the SHA-256 checksum of every package file.
 
 ### Integer replay
 
@@ -43,7 +43,7 @@ The integer checks cover 21 lift obstructions, 22 charts, twelve orientations an
 
 ### Lean build
 
-In a fresh copy, the following Bash commands run a serial build in the lean directory. An installed toolchain is the only dependency. The build takes a few minutes and prints three linter warnings, one in LiftP.Chart and two in LiftP.Cert. Lean reports a missing proof as a warning, so check the messages as well as the exit code.
+Run the following Bash commands with the pinned Lean toolchain.
 
 ```bash
 cd lean

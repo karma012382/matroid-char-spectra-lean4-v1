@@ -44,7 +44,7 @@
 {\LARGE\bfseries\color{ink}Characteristic spectra of orientable matroids\par}
 \vspace{9pt}
 {\large KΛRMA Research}\\[3pt]
-{\small v1.1.0\quad\href{https://doi.org/10.5281/zenodo.25658273}{Concept DOI 10.5281/zenodo.25658273}}
+{\small v1.1.1\quad\href{https://doi.org/10.5281/zenodo.25658273}{Concept DOI 10.5281/zenodo.25658273}}
 \end{center}
 \begin{abstract}
 A single collinearity can decide whether a projective configuration exists in exactly the characteristics $2$ and $3$, or in every characteristic except those two. We construct such a pair for any prescribed finite set of primes. Both matroids are simple, orientable and of rank three. The proof encodes an integer by additions on three concurrent lines and obtains the orientation from a separate real configuration.
@@ -68,7 +68,7 @@ elements, differing in just one basis, with
 Each allowed prime admits a finite representing field. The second matroid is representable over every field of characteristic zero. These two forms of spectrum exhaust the possibilities for all finite matroids.
 \end{thm}
 
-Morales \cite[Theorem 1.4]{M} realizes $\{p\}$ by an orientable doubled spike of rank $2p+2$. Question 5.2 of that paper asks which finite sets occur for orientable matroids. Theorem~\ref{main} gives every set, including the empty one. The nine-point non-Pappus matroid already gives an orientable example with empty spectrum by relaxing a line of the real Pappus configuration. Taking $P=\{p\}$ also answers the rank-three existence part of Question 5.1. The minimum size across ranks is a separate problem.
+Morales \cite[Theorem 1.4]{M} realizes $\{p\}$ by an orientable doubled spike of rank $2p+2$. Question 5.2 of that paper asks which finite sets occur for orientable matroids. Theorem~\ref{main} gives every set, including the empty one. The nine-point non-Pappus matroid already gives an orientable example with empty spectrum by relaxing a line of the real Pappus configuration. Taking $P=\{p\}$ also answers the rank-three existence part of Question 5.1.
 
 Kahn and Reid already realized the two forms in rank three without prescribing an orientation \cite[Proposition 2.5]{B}. Reid's examples admit real representations. The challenge for nonempty finite spectra is to produce signs when characteristic zero is forbidden.
 
@@ -106,7 +106,7 @@ The two copies cost six points each and the three additions cost ten each. With 
 \paragraph{Related constructions.}
 The abstract of He \cite{He} claims every finite set of primes, including the empty set, using orientable matroids of rank six. It also describes a thirteen-point rank-three example for $\{13\}$. The nineteen-point example for $\{103\}$ in \cite{T} predates this paper. The cycles below share the idea of independent parameters with the triangular construction of Chen, Li and Wang \cite[Section 3]{C}. Concurrency makes the arithmetic additive here.
 
-Morales's Question 5.3 concerns \emph{algebraic} representations of the doubled spike constructed there. On 21 December 2026, skyho0526 \cite{S} posted an AI-generated Lean proof excluding positive characteristics other than $p$ for that question. Our theorem concerns linear representations of a different family.
+Morales's Question 5.3 concerns \emph{algebraic} representations of the doubled spike constructed there. The Lean proof by skyho0526 \cite{S} excludes positive characteristics other than $p$ for that question.
 
 \newpage
 \section{Arithmetic on three lines}
@@ -429,7 +429,7 @@ The integer replay tests the two patterns for $1\le N\le300$, the 21 obstruction
 
 The classical restrictions on spectra are due to Rado and V\'amos. See Oxley \cite[Propositions 6.8.2 and 6.8.3]{Ox}. For the rank-three constructions of Kahn \cite{K} and Reid see \cite[Proposition 2.5 and its proof]{B}. The Gordon and Brylawski benchmark $2\lfloor\log_2(p+1)\rfloor+6$ is described in \cite[Definition 17 and Proposition 19]{CV}. The explicit bounds in the Lean development (\texttt{Radix.main\_bounds}) improve it for every prime except $5$, where the displayed witness ties it.
 
-The literature check on 29 December 2026 covered arXiv, GitHub and Zenodo metadata through DataCite. The record for \cite{He} was registered on 12 December and removed on 18 December 2026. Our description refers to its surviving abstract. In \cite{S} the formal statement concerns algebraic independence over a base field. This differs from the determinant test in \eqref{coord}.
+In \cite{S} the formal statement concerns algebraic independence over a base field. This differs from the determinant test in \eqref{coord}.
 
 \paragraph{Use of AI.}
 \begingroup\hyphenpenalty=10000\exhyphenpenalty=10000
