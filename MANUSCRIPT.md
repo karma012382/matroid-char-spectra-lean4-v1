@@ -2,7 +2,7 @@
 
 KΛRMA Research · [Concept DOI 10.5281/zenodo.25658273](https://doi.org/10.5281/zenodo.25658273)
 
-v1.1.0 · [PDF](MANUSCRIPT.pdf) · [LaTeX source](MANUSCRIPT.tex) · [한국어 요약](SUMMARY_KO.md)
+v1.1.0 · [PDF](MANUSCRIPT.pdf) · [LaTeX source](MANUSCRIPT.tex)
 
 ## Abstract
 
