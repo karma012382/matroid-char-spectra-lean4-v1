@@ -8,21 +8,21 @@ For each finite set of primes, two simple orientable rank-three matroids on the 
 
 ## Reading the paper
 
-Start with [the paper](MANUSCRIPT.pdf) or [its source](MANUSCRIPT.tex). Theorem 1 answers [Morales, Question 5.2](https://arxiv.org/abs/2612.14131v1) for every finite set, including the empty set. It also answers the rank-three existence part of Question 5.1. The all-rank minimum remains outside the conclusion. Question 5.3 concerns algebraic representations of doubled spikes and is treated separately in [skyho0526's repository](https://github.com/skyho0526/doubled-spike-representability-disproof).
+Start with [the paper](MANUSCRIPT.pdf) or [its source](MANUSCRIPT.tex). Theorem 1 answers [Morales, Question 5.2](https://arxiv.org/abs/2612.14131v1) for every finite set, including the empty set. It also answers the rank-three existence part of Question 5.1. Question 5.3 concerns algebraic representations of doubled spikes and is treated separately in [skyho0526's repository](https://github.com/skyho0526/doubled-spike-representability-disproof).
 
 For the example with primes 2 and 3, follow the diagram on page 2 and Example 11 on page 6. Doubling the gap for 3 without a copy forces an extra collinearity in characteristic 3. Sections 3–6 prove the classification. Sections 7–9 treat smaller witnesses, lifting and incidence schemes. Appendix A connects the paper to the declarations. Compile the source three times with pdfLaTeX, with TikZ, Latin Modern and upquote installed.
 
-Read the [full Markdown paper](MANUSCRIPT.md) or the [Korean summary](SUMMARY_KO.md) alongside the PDF. All three use the same section numbers and write $\mathrm{Ch}(M)$ for the characteristic spectrum. The sign function $\chi$ appears in Section 5.
+Read the [full Markdown paper](MANUSCRIPT.md) alongside the PDF. Both use the same section numbers and write $\mathrm{Ch}(M)$ for the characteristic spectrum. The sign function $\chi$ appears in Section 5.
 
 ## What is proved
 
 [He’s abstract](https://commons.datacite.org/doi.org/10.5281/zenodo.25117619) claims all finite sets of primes, including the empty set, in rank six with orientable matroids. Theorem 1 gives a rank-three construction. Under the external checks and reduction in Section 8.2, an orientable rank-three matroid representable in positive characteristic but not in characteristic zero needs at least eleven points. Proposition 13 attains eleven at 7 and 11.
 
-Spectrum.Main contains q52, q52_empty and cofinite. Spectrum.WordN gives the common size. Spectrum.Plain shows what goes wrong without copies. The general restriction on spectra is proved in the paper. The classification of the 163 listed types is distinct from exhaustiveness of the list. The conditional minimum sizes additionally use QBridge, reduction to cores and an external eleven-point enumeration. These assumptions play no role in Theorem 1.
+Spectrum.Main contains q52, q52_empty and cofinite. Spectrum.WordN gives the common size. Spectrum.Plain shows what goes wrong without copies. The general restriction on spectra is proved in the paper. The conditional minimum sizes additionally use QBridge, reduction to cores and an external eleven-point enumeration.
 
 ## Verification
 
-The 105 source files in lean/ use the order in lean/modules.txt. The replay reads configurations.json and obstructions.json. All of these files, verify.py, the toolchain pin and LICENSE are byte-identical to v1.0.3. SHA256SUMS.txt covers every other package file.
+The 105 source files in lean/ use the order in lean/modules.txt. The replay reads configurations.json and obstructions.json. SHA256SUMS.txt covers every other package file.
 
 ### Integer replay
 
